@@ -1,6 +1,6 @@
 # Hello, I'm Rasmus Lindahl 👋
 
-I'm a software developer and technology enthusiast based in Sweden, currently working at ABB Robotics. I'm fascinated by most things tech and love to experiment and test the limits of intuition.
+I'm a software developer and technology enthusiast based in Sweden. I'm fascinated by most things tech and love to experiment and test the limits of intuition. You can find more of my projects at [lindahl.works](https://lindahl.works).
 
 ## 🚀 About Me
 
@@ -24,6 +24,7 @@ I'm a software developer and technology enthusiast based in Sweden, currently wo
 
 ## 📫 Get in Touch
 
+- Website: [lindahl.works](https://lindahl.works)
 - Email: rasmus.lindahl1996@gmail.com
 - [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rasmus-lindahl-6501371ba/)
 
